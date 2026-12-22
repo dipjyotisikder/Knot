@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+-   README shortened to an overview; the full reference moved to `docs/guide.md`
+
+### Documentation
+
+-   Profile examples now use `protected override void Configure()`; `protected internal override` does not compile outside the Knot assembly (CS0507)
+
 ### Fixed
 
 -   Collection mapping now properly handles empty collections when element type mappings are not registered
