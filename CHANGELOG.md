@@ -105,7 +105,7 @@ Version 1.0.0 is the first public release.
 1. Install from NuGet: `dotnet add package Knot`
 2. Update namespace imports to `using Knot;`
 3. Review the configuration API
-4. Check the [Migration Guide](docs/guides/migration-guide.md) for detailed instructions (if applicable)
+4. See the [full guide](docs/guide.md) for the complete API
 
 ## Release Process
 
