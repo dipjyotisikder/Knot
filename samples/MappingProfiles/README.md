@@ -16,7 +16,7 @@ This sample demonstrates how to organize mapping configurations using Knot's Pro
 ```csharp
 public class UserMappingProfile : Profile
 {
-    protected internal override void Configure()
+    protected override void Configure()
     {
         CreateMap<User, UserDto>(map =>
         {
